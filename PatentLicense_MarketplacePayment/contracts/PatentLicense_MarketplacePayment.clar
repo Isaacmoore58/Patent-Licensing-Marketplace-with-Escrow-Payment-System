@@ -245,7 +245,6 @@
     (ok true)
   )
 )
-
 ;; Purchase license with escrow
 (define-public (purchase-license (patent-id uint) (duration uint))
   (let
