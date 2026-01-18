@@ -59,7 +59,6 @@
     total-licenses: uint
   }
 )
-
 ;; Patent metadata (IPFS hash or similar)
 (define-map patent-metadata
   { patent-id: uint }
