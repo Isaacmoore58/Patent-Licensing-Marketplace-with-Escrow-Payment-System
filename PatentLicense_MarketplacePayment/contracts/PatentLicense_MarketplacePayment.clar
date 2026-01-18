@@ -310,7 +310,6 @@
     (ok { license-id: new-license-id, escrow-id: new-escrow-id })
   )
 )
-
 ;; Approve escrow (licensor approves to activate license)
 (define-public (approve-escrow (escrow-id uint))
   (let
