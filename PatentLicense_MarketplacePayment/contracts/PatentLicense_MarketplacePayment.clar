@@ -395,7 +395,6 @@
     (ok true)
   )
 )
-
 ;; Pay royalties
 (define-public (pay-royalty (license-id uint) (amount uint))
   (let
