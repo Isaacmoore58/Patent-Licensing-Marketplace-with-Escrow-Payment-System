@@ -440,7 +440,6 @@
     (ok new-payment-id)
   )
 )
-
 ;; Resolve disputed escrow (owner only)
 (define-public (resolve-dispute (escrow-id uint) (refund-to-payer bool))
   (let
