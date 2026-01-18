@@ -469,7 +469,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw platform fees (owner only)
 (define-public (withdraw-platform-fees (amount uint))
   (begin
