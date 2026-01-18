@@ -366,7 +366,6 @@
     (ok true)
   )
 )
-
 ;; Refund expired escrow
 (define-public (refund-expired-escrow (escrow-id uint))
   (let
