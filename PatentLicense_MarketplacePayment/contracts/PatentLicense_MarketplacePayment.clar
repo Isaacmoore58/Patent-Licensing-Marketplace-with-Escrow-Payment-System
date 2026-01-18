@@ -81,7 +81,6 @@
     total-royalties-paid: uint
   }
 )
-
 ;; Escrow Payments
 (define-map escrows
   { escrow-id: uint }
